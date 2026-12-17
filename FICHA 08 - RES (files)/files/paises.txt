@@ -1,0 +1,11 @@
+Portugal;Europa;Lisboa
+Espanha;Europa;Madrid
+Tailandia;Asia;Bangkok
+Suécia;Europa;Estocolmo
+Japão;Asia;Toquio
+Romenia;Europa;Bucareste
+Austria;Europa;Viena
+Grécia;Europa;Atenas
+Noruega;Europa;Oslo
+Islandia;Europa;Reiquiavique
+Brasil;America;Brasília
